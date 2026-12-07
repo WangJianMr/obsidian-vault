@@ -10,3 +10,7 @@
 Thumbs.db
 desktop.ini
 *.swp
+
+# Local-only project daily work logs (not committed to git)
+daily/*
+!daily/.gitkeep
