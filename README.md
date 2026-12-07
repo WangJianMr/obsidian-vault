@@ -4,9 +4,9 @@
 
 ## 目录结构
 
-- `rules/`：Antigravity 全局规则（如 `frontend-dev.md`）
+- `rules/`：Antigravity 全局规则（如 `frontend-dev.md`、`work-log.md`）
 - `docs/`：技术文档、方案设计、架构与学习笔记
-- `daily/`：日常开发记录与随手记
+- `daily/`：按项目名分目录的每日工作日志（`daily/<项目名>/YYYY-MM-DD.md`）与随手记
 
 ## 1. 在 Obsidian 中打开
 
